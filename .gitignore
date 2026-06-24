@@ -13,7 +13,11 @@ backend/dist
 
 # Database & uploads
 backend/discordgg.db
+backend/discordgg.db-*
 backend/uploads
+
+# Internal
+.kombai
 
 # Logs
 *.log
