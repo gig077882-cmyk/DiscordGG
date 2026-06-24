@@ -1,6 +1,6 @@
 import { io, Socket } from 'socket.io-client'
 
-export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000'
+export const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.PROD ? '' : 'http://localhost:3000')
 
 export function getToken() {
   return localStorage.getItem('discordgg_token')
